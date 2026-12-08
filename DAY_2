@@ -1,6 +1,14 @@
-public class Main
+1.public class Main
 {
 	public static void main(String[] args) {
 		System.out.println("NGP \"CS\" batch");
 	}
+}
+2.import java.util.*;
+class Main{
+public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+    int a = sc.nextInt();
+    System.out.print(a%10);
+}
 }
