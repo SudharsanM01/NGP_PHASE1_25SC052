@@ -20,3 +20,32 @@ class Main{
         System.out.print(a);
     }
 }
+4.import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        float a = sc.nextFloat();
+        System.out.printf("%f",a);
+    }
+}
+5.import java.util.*;
+class Main{
+public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    char ch = sc.next().charAt(0);
+    System.out.print(ch);
+}
+}
+6.import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if(a==0){
+            System.out.print("Equal");
+        }
+        else{
+            System.out.println("Not Equal");
+        }
+    }
+}
