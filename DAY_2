@@ -1,10 +1,12 @@
-1.public class Main
+1.Printing the string with double quotes
+public class Main
 {
 	public static void main(String[] args) {
 		System.out.println("NGP \"CS\" batch");
 	}
 }
-2.import java.util.*;
+2.unit number
+import java.util.*;
 class Main{
 public static void main(String[] args) {
     Scanner sc = new Scanner(System.in);
@@ -12,7 +14,8 @@ public static void main(String[] args) {
     System.out.print(a%10);
 }
 }
-3.import java.util.*;
+3.Get input and print in result
+import java.util.*;
 class Main{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
@@ -20,7 +23,8 @@ class Main{
         System.out.print(a);
     }
 }
-4.import java.util.*;
+4.Get float value and print in result
+import java.util.*;
 class Main{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
@@ -28,7 +32,8 @@ class Main{
         System.out.printf("%f",a);
     }
 }
-5.import java.util.*;
+5.Character print from the string
+import java.util.*;
 class Main{
 public static void main (String[] args) {
     Scanner sc = new Scanner(System.in);
@@ -36,7 +41,8 @@ public static void main (String[] args) {
     System.out.print(ch);
 }
 }
-6.import java.util.*;
+6.check the value is equal to zero or not
+import java.util.*;
 class Main{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
@@ -48,4 +54,102 @@ class Main{
             System.out.println("Not Equal");
         }
     }
+}
+7.greatest of two numbers
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        if(a>b){
+            System.out.print(a + " is greater");
+        }
+        else{
+            System.out.println(b + " is greater");
+        }
+    }
+}
+8.check whether the i/p is positive,negative or zero
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if(a>0){
+            System.out.print("Positive");
+        }
+        else if (a<0){
+            System.out.println("Negative");
+        }
+        else{
+            System.out.println("Zero");
+        }
+}
+}
+9.Check whether the given i/p is divisible by 3 if not print with remainder
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = a%3;
+        if(b == 0){
+            System.out.print("DIVISIBLE BY 3");
+        }
+        else{
+            System.out.println("NOT DIVISIBLE BY 3 AND REMAINDER IS "+b);
+        }
+}
+}
+10.Check the number is divisible by 3 print Hi,divisible by 5 print Hello,divisible by both print HiHello.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if(a%3 == 0 && a%5 == 0){
+            System.out.print("HiHello");
+        }
+        else if(a%3 == 0){
+            System.out.println("Hi");
+        }
+        else if(a%5 == 0){
+            System.out.println("Hello");
+        }
+}
+}
+11.check the gn year is a leap year or not
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if(a%400 == 0 || (a%4 == 0 && a%100!=0)){
+            System.out.print("Leap year");
+        }
+        else{
+            System.out.println("Not a leap year");
+        }
+    }    
+}
+12.Calculate the EB bill
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if(a<=100){
+            System.out.print(a*10);
+        }
+        else if(a>=100 && a<=200){
+            System.out.println(1000+(a-100)*15);
+        }
+        else if(a>=200 && a<=300){
+            System.out.print(2500+(a-200)*20);
+        }
+        else{
+            System.out.print(4500+(a-300)*25);
+        }
+}
 }
