@@ -183,3 +183,34 @@ class Main{
 OUTPUT:        
 ASUS                   |    MALAYALAM
 It is palindrome       |     Not a palindrome
+12.APPENDING THE STRING USING STRINGBUILDER
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s1=sc.nextLine();
+        String s2=sc.nextLine();
+        StringBuilder a = new StringBuilder(s1);
+        a.append(s2);
+        System.out.print(a);
+    }
+}
+OUTPUT:
+Today is 
+my day
+Today is my day
+13.import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        int a=sc.nextInt();
+        StringBuilder c = new StringBuilder(s);
+        c.deleteCharAt(a);
+        System.out.print(c);
+    }
+}
+output:
+hello
+1
+hllo
