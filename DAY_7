@@ -1,0 +1,185 @@
+1.Get input from the user and print it
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();         
+        System.out.print(s);
+    }
+}
+output:
+hello
+hello
+2.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.next();
+        System.out.print(s);
+    }
+}
+output:
+hello world
+hello
+3.find the length of the string without using inbuilt methods
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.next();
+        int c=0;
+        for(char ch: s.toCharArray())
+        c++;
+        System.out.print(c);
+    }
+}
+output:
+sudharsan
+9
+4.find the no of words in the string
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();//trim()-> to remove the extra spaces
+        int c=0;
+        for(char ch: s.toCharArray())
+            if(ch==' ')
+                c++;
+        System.out.print("No of words : "+(c+1));
+    }
+}
+output:
+Today is my day
+No of words : 4
+5.find the no of vowels in the string
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int c=0;
+        for(char ch: s.toCharArray())
+            if(ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u'||ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U')
+                c++;
+        System.out.print("No of vowels : "+(c));
+    }
+}
+output:
+I can do anything
+No of vowels : 5
+6.Toggle the input
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        for(char ch: s.toCharArray()){
+            if(ch>=65 && ch<=96){
+                ch+=32;
+                System.out.print(ch);}
+            else if(ch>=97&&ch<=126){
+                ch-=32;
+                System.out.print(ch);}
+    
+            else
+                System.out.print(ch);
+    }}
+    
+}
+output
+APPle 123#$
+appLE 123#$
+7.REVERSE THE STRING 
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        String a="";
+        for(char ch: s.toCharArray()){
+            a=ch+a;}
+        System.out.print(a);
+    }
+    
+}
+output:
+ASUS
+SUSA
+8.PRINT THE UNIQUE CHARACTERS
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int a[]=new int[256];
+        for(char ch: s.toCharArray()){
+            a[ch]++;}
+        for(int i=0;i<256;i++){
+            if(a[i]==1)
+            System.out.print((char)i);
+        }
+    }
+    
+}
+OUTPUT:
+BOTTLE
+BELO
+9.PRINT THE DUPLICATE CHARACTERS
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int a[]=new int[256];
+        for(char ch: s.toCharArray()){
+            a[ch]++;}
+        for(int i=0;i<256;i++){
+            if(a[i]>1)
+            System.out.print((char)i);
+        }
+    }
+    
+}
+OUTPUT:
+BOTTLE
+T
+10.PRINT THE DUPLICATE CHARACTER WITH THE COUNT
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int a[]=new int[256];
+        for(char ch: s.toCharArray()){
+            a[ch]++;}
+        for(int i=0;i<256;i++){
+            if(a[i]>=1)
+            System.out.print((char)i+""+a[i]);        }
+    }
+    
+}   
+OUTPUT:
+AAAAABBBBBBBBBBCCC
+A5B10C3
+11.CHECK THE STRING IS PALINDROME OR NOT
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        String a="";
+        for(char ch: s.toCharArray()){
+            a=ch+a;
+        }
+        if(a.equals(s))
+            System.out.print("It is palindrome");
+        else
+            System.out.print("Not a palindrome");
+    }
+    
+}   
+OUTPUT:        
+ASUS                   |    MALAYALAM
+It is palindrome       |     Not a palindrome
