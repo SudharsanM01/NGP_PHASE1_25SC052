@@ -66,3 +66,58 @@ OUTPUT:
 5
 7 2 5 8 1 
 1 2 5 7 8 
+3.SELECTION SORT
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int a[]=new int[n];
+        for(int i=0;i<n;i++)
+        a[i]=sc.nextInt();
+       for(int i=0;i<n-1;i++){
+           int m=i;
+           for(int j=i+1;j<n;j++){
+               if(a[j]<a[m])
+               m=j;
+           }
+           int temp=a[i];
+           a[i]=a[m];
+           a[m]=temp;
+       }
+      for(int i=0;i<n;i++)
+      System.out.print(a[i]+" ");
+    }
+}
+OUTPUT:
+5
+5 3 8 1 2
+1 2 3 5 8 
+4.QUICK SORT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc= new Scanner(System.in);
+		int n = sc.nextInt();
+		int a[] = new int[n];
+		for(int i =0;i<n;i++)
+		a[i]=sc.nextInt();
+		for(int i =1;i<n;i++){
+		    int key =a[i];
+		    int j =i-1;
+		    while(j>=0 && a[j] >key){
+		        a[j+1] = a[j];
+		        j--;
+		        
+		    }
+		    a[j+1] = key;
+		}
+		for(int i =0;i<n;i++)
+		System.out.print(a[i] +" ");
+	}
+}
+OUTPUT:
+5
+5 3 8 1 2
+1 2 3 5 8 
