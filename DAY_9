@@ -117,3 +117,42 @@ class Main
 OUTPUT:
 2000 5 4.3
 Simple Interest: 430.0
+
+TYPES OF METHODS:
+1.METHOD WITH NO ARGUMENT AND NO RETURN TYPE
+returntype methodname()//method definition
+{
+    //set of statements
+}
+public static void main(String[] args){
+    methodname();//method calling
+}
+
+2.METHOD WITH NO ARGUMENT AND RETURN TYPE
+returntype methodname(datatype variablename)//method definition
+{
+    //set of statements
+}
+public static void main(String[] args){
+    methodname(parameters);
+}
+
+3.METHOD WITH NO ARGUMENT AND RETURN TYPE
+returntype methodname()//method definition
+{
+    //set of statements
+    return variablename;
+}
+public static void main(String[] args){
+    datatype variablename=methodname();
+}
+
+4.METHOD WITH ARGUMENT AND RETURN TYPE
+returntype methodname(datatype variablename)//method definition
+{
+    //set of statements
+    return variablename;
+}
+public static void main(String[] args){
+    datatype variablename=methodname(parameters);
+}
