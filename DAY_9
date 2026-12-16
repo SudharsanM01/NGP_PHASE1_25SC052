@@ -1,1 +1,118 @@
-                                                                                                                    
+2.CREATING A DEFAULT CONSTRUCTOR
+import java.util.*;
+class Main
+{
+    int r;
+    String n;
+    Main(){
+    System.out.println(r+" "+n);}
+	public static void main(String[] args) {
+	    Main obj=new Main();
+		System.out.println("Hello World");
+	}
+}
+OUTPUT:
+0 null
+Hello World
+2.PARAMETERIZED CONSTRUCTOR
+import java.util.*;
+class Main
+{
+    int rollno;
+    String name;
+    Main(int r,String n){
+        this.rollno=r;
+        this.name=n;
+    System.out.println(rollno+" "+name);}
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int r=sc.nextInt();
+	    String n=sc.nextLine();
+	    Main obj=new Main(r,n);
+		System.out.println("Hello World");
+	}
+}
+OUTPUT:
+52 Sudharsan
+52  Sudharsan
+Hello World
+3.COPY CONSTRUCTOR
+import java.util.*;
+class Main
+{
+    int rollno;
+    String name;
+    Main(int r,String n){
+        this.rollno=r;
+        this.name=n;
+}
+    Main(Main obj4){
+        obj4.rollno=01;
+        obj4.name="Arjun";
+    }
+    void display(){
+        System.out.println(rollno+" "+name);
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int r=sc.nextInt();
+	    String n=sc.nextLine();
+	    Main obj4=new Main(r,n);
+	    Main obj5=new Main(obj4);
+	    obj4.display();
+	}
+}
+OUTPUT:
+52 Sudharsan
+1 Arjun
+4.AREA OF RECTANGLE USING PARAMETERISED CONSTRUCTOR
+import java.util.*;
+class Main
+{
+    int length;
+    int breadth;
+    Main(int l,int b){
+        this.length=l;
+        this.breadth=b;
+}
+    void display(){
+        System.out.println("Area : "+(length*breadth));
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int l=sc.nextInt();
+	    int b=sc.nextInt();
+	    Main obj4=new Main(l,b);
+	    obj4.display();
+	}
+}
+OUTPUT:
+5 2
+Area : 10
+5.SIMPLE INTEREST
+import java.util.*;
+class Main
+{
+    int simple;
+    int rate;
+    int time;
+    Main(int s,int r,int t){
+        this.simple=s;
+        this.rate=r;
+        this.time=t;
+}
+    void display(){
+        System.out.println("Simple Interest: "+(simple*rate*time)/100);
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int s=sc.nextInt();
+	    int r=sc.nextInt();
+	    int t=sc.nextInt();
+	    Main obj4=new Main(s,r,t);
+	    obj4.display();
+	}
+}
+OUTPUT:
+10 20 30
+Simple Interest: 60
