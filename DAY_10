@@ -244,3 +244,54 @@ Main.java:14: error: cannot assign a value to final variable a
     a=10;
     ^
 1 error
+
+8.BANK PRG USING CLASS
+class BankAccount{
+    private String accountHolder;
+    private double balance;
+    BankAccount(String name,double balance){
+        this.accountHolder=name;
+        if(balance>=0)
+        this.balance=balance;
+    }
+    public String getAccountHolder(){
+        return accountHolder;
+    }
+    public double getBalance(){
+        return balance;
+    }
+    public void deposit(double amount){
+        if(amount>0){
+            balance+=amount;
+            System.out.print("Amount Deposited");
+        }
+        else
+        System.out.println("Invalid Deposit Amount");
+    }
+    public void withdraw(double amount){
+        if(amount>0&& amount<=balance){
+            balance-=amount;
+            System.out.println("Amount withdrawn Successfully!");
+        }
+        else
+        System.out.println("Insufficient Balance!");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        BankAccount sc=new BankAccount("Kiran",3000);
+        System.out.println(sc.getAccountHolder());
+        System.out.println(sc.getBalance());
+        sc.deposit(2000);
+        System.out.println("Balance After Deposit : "+sc.getBalance());
+        sc.withdraw(1000);
+        System.out.println("Balance after withdrawn: "+sc.getBalance());
+    }
+}
+OUTPUT:
+Kiran
+3000.0
+Amount Deposited
+Balance After Deposit : 5000.0
+Amount withdrawn Successfully!
+Balance after withdrawn: 4000.0
