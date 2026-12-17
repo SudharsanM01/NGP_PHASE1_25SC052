@@ -173,3 +173,74 @@ Silver
 Gold
 Grandfather property:
 Gold
+
+5.FINAL KEYWORD:(CLASS)
+final class Grandfather{
+    void gen1(){
+        System.out.println("Gold");
+    }
+}
+class Father extends Grandfather{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Main{
+public static void main(String[] args){
+    Father f = new Father();
+    f.gen1();
+    }
+}
+OUTPUT:
+Main.java:6: error: cannot inherit from final Grandfather
+class Father extends Grandfather{
+                     ^
+1 error
+
+
+6.FINAL KEYWORD:(METHOD)
+class Grandfather{
+    final void gen1(){
+        System.out.println("Gold");
+    }
+}
+class Father extends Grandfather{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Main{
+public static void main(String[] args){
+    Father f = new Father();
+    f.gen1();
+    }
+}
+OUTPUT:
+Main.java:6: error: cannot inherit from final Grandfather
+class Father extends Grandfather{
+                     ^
+1 error
+
+7.FINAL KEYWORD:
+class Grandfather{
+    void gen1(){
+        System.out.println("Gold");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        System.out.println("Silver");
+    }
+}
+class Main{
+public static void main(String[] args){
+    final int a=5;
+    a=10;
+    System.out.println(a);
+    }
+}
+OUTPUT:
+Main.java:14: error: cannot assign a value to final variable a
+    a=10;
+    ^
+1 error
