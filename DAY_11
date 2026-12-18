@@ -270,3 +270,51 @@ class Bike extends Vehicle{
 OUTPUT:
 car starts by using key
 Bike starts by using selfstart
+INTERFACES:
+interface Camera{
+    void photo();
+}
+interface Music{
+    void playsongs();
+}
+class iQOO implements Camera,Music{
+    public void photo(){
+        System.out.println("Clarity is good");
+    }
+    public void playsongs(){
+        System.out.println("Sound is clear without noise");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        iQOO neo=new iQOO();
+        neo.photo();
+        neo.playsongs();
+    }
+}
+OUTPUT:
+Clarity is good
+Sound is clear without noise
+interface Payment{
+    void pay(double amount);
+}
+class GooglePay implements Payment{
+    public void pay(double amount){
+        System.out.println("Payment using GooglePay");
+        System.out.println("Amount paid "+amount);
+    }
+}
+class GooglePay implements Payment{
+    public void pay(double amount){
+        System.out.println("Payment using Creditcard");
+        System.out.println("Amount paid "+amount);
+    }
+}
+class Main{
+public static void main(String[] args){
+    Scanner sc=new Scanner(System.in);
+    int n=sc.nextInt();
+    if(n==1)
+    
+    }
+}
