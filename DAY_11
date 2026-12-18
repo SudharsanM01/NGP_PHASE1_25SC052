@@ -244,3 +244,29 @@ Area of Circle   : 3.14 sq.units
 Area of Rectangle: 24   sq.units
 Area of Triangle : 9.0  sq.units
 ***********     **********      ***********
+
+--------------------------------------------------------------------------------------
+ABSTRACT CLASS:
+1.abstract class Vehicle{
+    abstract void start();
+}
+class Car extends Vehicle{
+    void start(){
+        System.out.println("car starts by using key");
+    }
+}
+class Bike extends Vehicle{
+    void start(){
+        System.out.println("Bike starts by using selfstart");
+    }
+}class Main{
+    public static void main(String[] args){
+        Car obj1=new Car();
+        obj1.start();
+        Bike obj2=new Bike();
+        obj2.start();
+    }
+}
+OUTPUT:
+car starts by using key
+Bike starts by using selfstart
