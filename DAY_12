@@ -1,0 +1,118 @@
+COLLECTIONS:
+1.SIMPLE ARRAYLIST PRG:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        ArrayList obj=new ArrayList();
+        obj.add(4);
+        obj.add(7.5);
+        obj.add('s');
+        obj.add("Java");
+        System.out.println(obj);
+    }
+}
+OUTPUT:
+[4, 7.5, s, Java]
+
+2.GETTING INPUT IN THE RUNTIME:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        ArrayList obj=new ArrayList();
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+    }
+}
+OUTPUT:
+4
+10 20 30 40
+[10, 20, 30, 40]
+
+3.GENERIC:\\FOR USING SPECIFIC DATATYPE:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        ArrayList<Integer>obj=new ArrayList<>();
+        obj.add(50);
+        obj.add(90);
+        obj.add(80);
+        System.out.println(obj);
+    }
+}
+OUTPUT:
+[50, 90, 80]
+
+4.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        ArrayList obj=new ArrayList();
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        obj.add(2,35);
+        System.out.println(obj);
+        System.out.println(obj.get(4));
+    }
+}
+OUTPUT:
+5
+10 20 30 40 50
+[10, 20, 30, 40, 50]
+[10, 20, 35, 30, 40, 50]
+40
+
+5.REPLACING AND REMOVING:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        ArrayList obj=new ArrayList();
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        obj.set(2,80);
+        System.out.println(obj);
+        obj.remove(4);
+        System.out.println(obj);
+    }
+}
+OUTPUT:
+5
+10 20 30 40 50
+[10, 20, 30, 40, 50]
+[10, 20, 80, 40, 50]
+[10, 20, 80, 40]
+
+6.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        ArrayList obj=new ArrayList();
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        obj.remove(Integer.valueOf(50));
+        System.out.println(obj);
+        System.out.println(obj.size());
+    }
+}
+OUTPUT:
+5
+10 20 30 40 50
+[10, 20, 30, 40, 50]
+[10, 20, 30, 40]
+4
