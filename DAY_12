@@ -366,3 +366,45 @@ Student marks:
 
 Total Marks: 390
 Average Marks: 78.0
+
+import java.util.*;
+class Shopping{
+    public static void main (String[] args) {
+        Scanner  sc=new Scanner(System.in);
+        ArrayList<Integer> a=new ArrayList<>();
+        int n=sc.nextInt();
+        System.out.println("Enter "+n+" product prices: ");
+        for(int i=0;i<n;i++){
+            a.add(sc.nextInt());
+        }
+        System.out.println();
+        System.out.println("Product Prices: ");
+        int t=0;
+        for(int amount:a){
+           System.out.println(amount);
+            t+=amount;
+        }
+        System.out.println(t);
+        if(t>=1000 && t<=2999){
+            int h=10;
+            int d=h/100*t;
+            System.out.println("Discount: 10%");
+            System.out.println("Discount Amount: Rs."+d);
+            System.out.println("Final Bill Amount: Rs. "+(t-d));
+        }
+        else if(t>=3000 && t<=4999){
+            int h=150;
+            int d=h/100*t;
+            System.out.println("Discount: 15%");
+            System.out.println("Discount Amount: Rs."+d);
+            System.out.println("Final Bill Amount: Rs. "+(t-d));
+        }
+        else if(t>=5000){
+            int h=20;
+            int d=h/100*t;
+            System.out.println("Discount: 20%");
+            System.out.println("Discount Amount: Rs."+d);
+            System.out.println("Final Bill Amount: Rs. "+(t-d));
+        }
+    }
+}
