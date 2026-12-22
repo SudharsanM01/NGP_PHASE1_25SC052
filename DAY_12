@@ -367,7 +367,7 @@ Student marks:
 Total Marks: 390
 Average Marks: 78.0
 
-3.
+3.ARRAYLIST:
 import java.util.*;
 class Shopping{
     public static void main (String[] args) {
@@ -411,7 +411,8 @@ class Shopping{
 }
 
 
-4.import java.util.*;
+4.STACK:
+import java.util.*;
 class Main{
     public static void main (String[] args) {
         Scanner sc=new Scanner(System.in);
@@ -486,3 +487,157 @@ Returns the number of elements
 0
 Checks whether the stack is empty
 true
+
+
+
+HASHSET:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        HashSet<Integer> hs = new HashSet<>();
+    System.out.println("Adds an element to the HashSet:");
+    hs.add(10);
+    hs.add(20);
+    hs.add(30);
+    System.out.println(hs);
+    System.out.println("Removes the specified element from the HashSet:");
+    hs.remove(10);
+    System.out.println(hs);
+    System.out.println("Checks whether the specified element is present in the HashSet:");
+    System.out.println(hs.contains(20));
+    System.out.println("Returns the total number of elements present in the HashSet:");
+    System.out.println(hs.size());
+    System.out.println("Checks whether the HashSet is empty:");
+    System.out.println(hs.isEmpty());
+    System.out.println("Removes all elements from the HashSet:");
+    hs.clear();
+    System.out.println(hs);
+    System.out.println("Adds all elements from another collection into the HashSet:");
+    hs.add(10);
+    hs.add(20);
+    hs.add(30);
+    System.out.println(hs);
+    HashSet<Integer> hs2 = new HashSet<>();
+    hs2.add(40);
+    hs2.add(30);
+    hs.addAll(hs2);
+    System.out.println(hs);
+    System.out.println("Removes all elements that are common between two collections from the HashSet:");
+    hs.removeAll(hs2);
+    System.out.println(hs);
+    System.out.println("Keeps only the common elements between two collections and removes the remaining elements:");
+    hs.retainAll(hs2);
+    System.out.println(hs);
+    System.out.println("Returns an iterator to traverse the elements present in the HashSet");
+    hs.add(10);
+    hs.add(20);
+    hs.add(30);
+    Iterator<Integer> it = hs.iterator();
+        while(it.hasNext()){
+            System.out.println(it.next());
+        }
+    }
+}
+OUTPUT:
+Adds an element to the HashSet:
+[20, 10, 30]
+Removes the specified element from the HashSet:
+[20, 30]
+Checks whether the specified element is present in the HashSet. Returns true or false:
+[20, 10, 30]
+Returns the total number of elements present in the HashSet:
+[20, 10, 30]
+Checks whether the HashSet is empty. Returns true if empty, otherwise false:
+[20, 10, 30]
+Removes all elements from the HashSet:
+[]
+Adds all elements from another collection into the HashSet. Duplicate elements are ignored:
+[20, 10, 30]
+[20, 30]
+Removes all elements that are common between two collections from the HashSet:
+[20, 10, 30]
+Keeps only the common elements between two collections and removes the remaining elements:
+[20, 30]
+Returns an iterator to traverse the elements present in the HashSet
+[20, 10, 30]
+
+
+LINKEDHASHSET:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+    LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+    //Add
+    System.out.println("Adds an element to the LinkedHashSet:");
+lhs.add(10);
+lhs.add(20);
+lhs.add(30);
+    System.out.println(lhs);
+    //remove
+    System.out.println("Removes the specified element from the LinkedHashSet:");
+    lhs.remove(10);
+    System.out.println(lhs);
+    //contains
+    System.out.println("Checks whether the specified element is present in the LinkedHashSet:");
+    System.out.println(lhs.contains(20));
+    //size
+    System.out.println("Returns the total number of elements present in the LinkedHashSet:");
+    System.out.println(lhs.size());
+    //isEmpty()
+    System.out.println("Checks whether the LinkedHashSet is empty:");
+    System.out.println(lhs.isEmpty());
+    //clear
+    System.out.println("Removes all elements from the LinkedHashSet:");
+    lhs.clear();
+    System.out.println(lhs);
+    System.out.println("Adds all elements from another collection into the HashSet:");
+    lhs.add(10);
+    lhs.add(20);
+    lhs.add(30);
+    System.out.println(lhs);
+    LinkedHashSet<Integer> lhs2 = new LinkedHashSet<>();
+    lhs2.add(40);
+    lhs2.add(30);
+    lhs.addAll(lhs2);
+    System.out.println(lhs);
+    System.out.println("Removes all elements that are common between two collections from the LinkedHashSet:");
+    lhs.removeAll(lhs2);
+    System.out.println(lhs);
+    System.out.println("Keeps only the common elements between two collections and removes the remaining elements:");
+    lhs.retainAll(lhs2);
+    System.out.println(lhs);
+    System.out.println("Returns an iterator to traverse the elements present in the LinkedHashSet");
+    lhs.add(10);
+    lhs.add(20);
+    lhs.add(30);
+    Iterator<Integer> it = lhs.iterator();
+        while(it.hasNext()){
+            System.out.println(it.next());
+        }
+    }
+}
+OUTPUT:
+Adds an element to the LinkedHashSet:
+[10, 20, 30]
+Removes the specified element from the LinkedHashSet:
+[20, 30]
+Checks whether the specified element is present in the LinkedHashSet:
+true
+Returns the total number of elements present in the LinkedHashSet:
+2
+Checks whether the LinkedHashSet is empty:
+false
+Removes all elements from the LinkedHashSet:
+[]
+Adds all elements from another collection into the HashSet:
+[10, 20, 30]
+[10, 20, 30, 40]
+Removes all elements that are common between two collections from the LinkedHashSet:
+[10, 20]
+Keeps only the common elements between two collections and removes the remaining elements:
+[]
+Returns an iterator to traverse the elements present in the LinkedHashSet
+10
+20
+30
+
