@@ -149,3 +149,143 @@ Returns an iterator to traverse the elements present in the LinkedHashSet
 10
 20
 30
+
+3.TREESET:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        TreeSet<Integer> ts = new TreeSet<>();
+        for(int i=0;i<n;i++){
+            ts.add(sc.nextInt());
+        }
+        System.out.println(ts);
+    }
+}
+OUTPUT:
+5
+2
+6
+4
+2
+1
+[1, 2, 4, 6]
+
+4.TREESET :
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        TreeSet <Integer> ts = new TreeSet<>();
+        //1.add
+        System.out.println("Adds an element to the TreeSet: ");
+        ts.add(30);
+        ts.add(10);
+        ts.add(20);
+        System.out.println(ts);
+        //2.remove
+        System.out.println("Removes the specified element from the TreeSet: ");
+        ts.remove(10);
+        System.out.println(ts);
+        //3.contains
+        System.out.println("Checks whether the specified element is present in the TreeSet: ");
+        System.out.println(ts.contains(20));
+        //4.size
+        System.out.println("Find the size: ");
+        System.out.println(ts.size());
+        //5.isEmpty
+        System.out.println("Check the TreeSetis empty or not: ");
+        System.out.println(ts.isEmpty());
+        //6.clear
+        System.out.println("clear all elements: ");
+        ts.clear();
+        System.out.println(ts);
+        //7.add all elements
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        System.out.println(ts);
+        TreeSet <Integer> ts2 = new TreeSet<>();
+        ts2.add(20);
+        ts2.add(30);
+        System.out.println(ts2);
+        ts.addAll(ts2);
+        System.out.println("Add two treeset: ");
+        System.out.println(ts);
+        System.out.println("Remove the elements in ts which is present in ts2: ");
+        ts.removeAll(ts2);
+        System.out.println("Retain all: ");
+        ts.retainAll(ts2);
+        System.out.println(ts);
+        Iterator<Integer> it =ts.iterator();
+        while(it.hasNext()){
+            System.out.println(it.next());
+        }
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        System.out.println("First element: ");
+        System.out.println(ts.first());
+        System.out.println("Last element: ");
+        System.out.println(ts.last());
+        System.out.println("Higher: ");
+        System.out.println(ts.higher(20));
+        System.out.println("Lower: ");
+        System.out.println(ts.lower(20));
+        System.out.println("ceiling: ");
+        System.out.println(ts.ceiling(20));
+        System.out.println("Floor: ");
+        System.out.println(ts.floor(20));
+        System.out.println("PollFirst: ");
+        System.out.println(ts.pollFirst());
+        System.out.println("PollLast: ");
+        System.out.println(ts.pollLast());
+        ts.add(10);
+        ts.add(30);
+        System.out.println("DescendingSet: ");
+        System.out.println(ts.descendingSet());
+        System.out.println("subSet: ");
+        System.out.println(ts.subSet(10,30));
+    }
+}
+OUTPUT:
+Adds an element to the TreeSet: 
+[10, 20, 30]
+Removes the specified element from the TreeSet: 
+[20, 30]
+Checks whether the specified element is present in the TreeSet: 
+true
+Find the size: 
+2
+Check the TreeSetis empty or not: 
+false
+clear all elements: 
+[]
+[10, 20, 30]
+[20, 30]
+Add two treeset: 
+[10, 20, 30]
+Remove the elements in ts which is present in ts2: 
+Retain all: 
+[]
+First element: 
+10
+Last element: 
+30
+Higher: 
+30
+Lower: 
+10
+ceiling: 
+20
+Floor: 
+20
+PollFirst: 
+10
+PollLast: 
+30
+DescendingSet: 
+[30, 20, 10]
+subSet: 
+[10, 20]
