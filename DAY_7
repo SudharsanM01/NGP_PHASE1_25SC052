@@ -1,3 +1,4 @@
+
 1.Get input from the user and print it
 import java.util.*;
 class Main{
