@@ -11,6 +11,7 @@ class Main{
 output:
 hello
 hello
+
 2.
 import java.util.*;
 class Main{
