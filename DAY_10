@@ -1,3 +1,4 @@
+
 1.SINGLE INHERITANCE
 class Grandfather{
     void gen1(){
