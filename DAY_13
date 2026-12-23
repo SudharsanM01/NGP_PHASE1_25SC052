@@ -505,3 +505,133 @@ Checks whether the specified element is present in the queue:
 true
 Removes all elements from the queue:
 []
+
+VECTOR:
+Methods:
+add()
+set()
+get()
+remove()
+size()
+contains()
+isEmpty()
+clear()
+indexOf()
+firstelement()
+lastelement()
+elementAt()
+
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Vector<Integer> v = new Vector<>();
+        v.add(10);
+        v.add(20);
+        v.add(30);
+        System.out.println("Adding element: \n" + v);
+        v.add(1, 15);
+        System.out.println("Adding elementin in a specific index: \n" + v);
+        System.out.println("Get the element: \n" + v.get(0));
+        v.set(0, 5);
+        System.out.println("Set the element: \n" + v);
+        v.remove(1);
+        System.out.println("Removing the element: \n" + v);
+        System.out.println("Size of the vector: \n" + v.size());
+        System.out.println("Checks the element is present or not: \n" + v.contains(20));
+        System.out.println("Checks whether the vector is empty or not: \n" + v.isEmpty());
+        v.clear();
+        System.out.println("Clearing all elements: \n" + v);
+        v.add(10);
+        v.add(20);
+        v.add(30);
+        v.add(40);
+        System.out.println("Index of the element: \n" + v.indexOf(20));
+        System.out.println("First element in the vector: \n" + v.firstElement());
+        System.out.println("Last element in the vector: \n" + v.lastElement());
+        System.out.println("Element at the specific index position: \n" + v.elementAt(1));
+    }
+}
+OUTPUT:
+Adding element: 
+[10, 20, 30]
+Adding elementin in a specific index: 
+[10, 15, 20, 30]
+Get the element: 
+10
+Set the element: 
+[5, 15, 20, 30]
+Removing the element: 
+[5, 20, 30]
+Size of the vector: 
+3
+Checks the element is present or not: 
+true
+Checks whether the vector is empty or not: 
+false
+Clearing all elements: 
+[]
+Index of the element: 
+1
+First element in the vector: 
+10
+Last element in the vector: 
+40
+Element at the specific index position: 
+20
+
+
+PRIORITY QUEUE:
+Methods:
+addFirst()
+addLast()
+ 
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Deque<Integer> dq = new ArrayDeque<>();
+        dq.addFirst(20);
+        dq.addFirst(10);
+        System.out.println("Inserting the element at front: " + dq);
+        dq.addLast(30);
+        System.out.println("Inserting the element at last: " + dq);
+        dq.offerFirst(5);
+        System.out.println("Using Offer to insert the element at front: " + dq);
+        dq.offerLast(40);
+        System.out.println("Using Offer to insert the element at last: " + dq);
+        System.out.println("Removing the first element: " + dq.removeFirst());
+        System.out.println("Removing the last element: " + dq.removeLast());
+        System.out.println("Using poll to remove the element at front: " + dq.pollFirst());
+        System.out.println("Using poll to remove the element at last: " + dq.pollLast());
+        System.out.println("Get  the first element: " + dq.getFirst());
+        System.out.println("Get  the last element: " + dq.getLast());
+        System.out.println("Without removing print the top element: " + dq.peekFirst());
+        System.out.println("Without removing print the last element: " + dq.peekLast());
+        dq.push(100);
+        System.out.println("Adding the element in end: " + dq);
+        System.out.println("Removing the element: " + dq.pop());
+        System.out.println("Checks the elementis present or not: " + dq.contains(30));
+        System.out.println("Size of the queue: " + dq.size());
+        System.out.println("Checks the queue is empty or not: " + dq.isEmpty());
+        dq.clear();
+        System.out.println("clear all elements in the queue: " + dq);
+    }
+}
+OUTPUT:
+Inserting the element at front: [10, 20]
+Inserting the element at last: [10, 20, 30]
+Using Offer to insert the element at front: [5, 10, 20, 30]
+Using Offer to insert the element at last: [5, 10, 20, 30, 40]
+Removing the first element: 5
+Removing the last element: 40
+Using poll to remove the element at front: 10
+Using poll to remove the element at last: 30
+Get  the first element: 20
+Get  the last element: 20
+Without removing print the top element: 20
+Without removing print the last element: 20
+Adding the element in end: [100, 20]
+Removing the element: 100
+Checks the elementis present or not: false
+Size of the queue: 1
+Checks the queue is empty or not: false
+clear all elements in the queue: []
