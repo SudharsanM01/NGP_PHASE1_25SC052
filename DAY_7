@@ -38,6 +38,7 @@ class Main{
 }
 output:
 sudharsan
+
 9
 4.find the no of words in the string
 import java.util.*;
