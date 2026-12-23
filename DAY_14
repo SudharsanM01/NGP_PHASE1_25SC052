@@ -131,3 +131,41 @@ class Main{
         System.out.println(p(n));
     }
 }
+
+COUNT NO OF DIGITS:
+import java.util.*;
+class Main{
+    static int p(int a){
+        if(a==0)
+        return 0;
+        int c=0;
+        while(a!=0){
+        a/=10;
+            c++;}
+        return c;
+        }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        System.out.println(p(a));
+    }
+}
+OUTPUT:
+123
+3
+
+import java.util.*;
+	class Main{
+	    static int p(int a,int b){
+	        if(b==0)
+	        return 1;
+	        return a*p(a,b-1);
+	        //return (int)Math.pow(a,b);
+	    }
+	    public static void main (String[] args) {
+	        Scanner sc=new Scanner(System.in);
+	        int a=sc.nextInt();
+     int b=sc.nextInt();
+     System.out.println(p(a,b));
+	    }
+	}
