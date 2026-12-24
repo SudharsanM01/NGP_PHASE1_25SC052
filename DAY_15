@@ -46,3 +46,36 @@ OUTPUT:
 5
 14 57 65 2 1
 MAximum element in the array: 65
+
+3.REVERSING THE ARRAY:
+import java.util.*;
+class Main{
+    static void rev(int a[],int s,int e){
+        if(s>=e)
+        return;
+        int temp =a[s];
+        a[s]=a[e];
+        a[e]=temp;
+        
+        rev(a,s+1,e-1);
+}
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int a[]=new int[n];
+        for(int i=0;i<n;i++){
+            a[i]=sc.nextInt();
+        }
+        rev(a,0,n-1);
+        for(int i:a)
+        System.out.print(i+" ");
+    }
+}
+OUTPUT:
+5
+1
+2
+3
+4
+5
+5 4 3 2 1 
