@@ -86,12 +86,12 @@ class Main{
     static int m(int a[],int n,int m,int f){
         if(n==a.length)
         return f;
-        if(a[n]==0)
+        if(a[n]==0){
         m++;
+        if(m>f)
+        f=m;}
         else
         m=0;
-        if(m>f)
-        f=m;
         return m(a,n+1,m,f);
     }
     public static void main (String[] args) {
