@@ -323,6 +323,7 @@ Enter the choice:
 Enter the choice: 
 5
 Exiting...
+
 import java.util.*;
 class Main{
     static char a[];
@@ -366,5 +367,264 @@ class Main{
     System.out.println("Not valid");
     }
 }
+OUTPUT:
+[{()}]
+Valid
 
+QUEUE:
+import java.util.*;
+class Queue{
+    int rear,front;
+    int arr[];
+    int n;
+    Queue(int size){
+        this.n=size;
+        arr=new int[n];
+        this.rear=-1;
+        this.front=0;
+    }
+    void enqueue(int d){
+        if(rear==n-1){
+            System.out.print("Queue is full");
+            return;
+        }
+        arr[++rear]=d;
+        System.out.print(arr[rear]+" ");
+    }
+    void dequeue(){
+        if(front>rear){
+            System.out.print("Queue is empty");
+            return;
+        }
+        System.out.print(arr[front++]+" ");
+    }
+    void display(){
+        if(front>rear){
+            System.out.println("Queue is empty");
+            return;
+        }
+        for(int i=0;i<n;i++){
+            System.out.println(arr[i]+" ");
+        }
+        System.out.println();
+    }
+}
+class Main{
+public static void main (String[] args) {
+    Scanner sc= new Scanner(System.in);
+    int n = sc.nextInt();
+    Queue q = new Queue(n);
+    while(true){
+        System.out.println("1.Enqueue");
+        System.out.println("2.Dequeue");
+        System.out.println("3.Display");
+        System.out.println("4.Exit");
+        System.out.println("Enter the choice:");
+        int c=sc.nextInt();
+        switch(c){
+            case 1:
+                System.out.println("Enter the element:");
+                int d = sc.nextInt();
+                q.enqueue(d);
+                break;
+            case 2:
+                q.dequeue();
+                break;
+            case 3:
+                q.display();
+                break;
+            case 4:
+                return;
+            default:
+                System.out.println("Invalid choice");
+        }
+    }
+    
+    }
+}
+OUTPUT:
+5
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+Enter the choice:
+1
+Enter the element:
+10
+10 1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+Enter the choice:
+1
+Enter the element:
+20
+20 1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+Enter the choice:
+1
+Enter the element:
+30
+30 1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+Enter the choice:
+3
+10 
+20 
+30 
+0 
+0 
 
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+Enter the choice:
+2
+10 1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+Enter the choice:
+3
+10 
+20 
+30 
+0 
+0 
+
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+Enter the choice:
+4
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data = d;
+        this.next = null;
+    }
+}
+class Queue{
+    Node rear,front;
+    
+    void enqueue(int d){
+        Node n = new Node(d);
+        if(rear ==null){
+            rear = front = n;
+        }
+        else{
+            rear.next = n;
+            rear = n;
+        }
+    }
+    void dequeue(){
+        if(front== null){
+            System.out.println("Queue is Empty");
+            return;
+        }
+        else{
+        System.out.println(front.data+" ");
+        front = front.next;}
+    }
+    void display(){
+        if(front==null){
+            System.out.println("Queue is empty");
+            return;
+        }
+        else{
+        Node temp = front;
+        while(temp !=null){
+            System.out.print(temp.data+" ");
+            temp = temp.next;
+        }
+            System.out.println();
+        }
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        Queue q = new Queue();
+        while(true){
+            System.out.println("1.ENQUEUE");
+            System.out.println("2.DEQUEUE");
+            System.out.println("3.DISPLAY");
+            System.out.println("4.EXIT");
+            System.out.println("Enter the choice:");
+            int c = sc.nextInt();
+            switch(c){
+                case 1 :
+                    System.out.println("Enter the element to insert:");
+                    int d = sc.nextInt();
+                    q.enqueue(d);
+                    break;
+                case 2:
+                    q.dequeue();
+                    break;
+                case 3:
+                    q.display();
+                    break;
+                case 4:
+                    return;
+                default:
+                System.out.println("Invalid Choice:");
+                    
+            }
+        }
+    }
+}
+OUTPUT:
+1.ENQUEUE
+2.DEQUEUE
+3.DISPLAY
+4.EXIT
+Enter the choice:
+1
+Enter the element to insert:
+10
+1.ENQUEUE
+2.DEQUEUE
+3.DISPLAY
+4.EXIT
+Enter the choice:
+1
+Enter the element to insert:
+20
+1.ENQUEUE
+2.DEQUEUE
+3.DISPLAY
+4.EXIT
+Enter the choice:
+1
+Enter the element to insert:
+30
+1.ENQUEUE
+2.DEQUEUE
+3.DISPLAY
+4.EXIT
+Enter the choice:
+ 2
+10 
+1.ENQUEUE
+2.DEQUEUE
+3.DISPLAY
+4.EXIT
+Enter the choice:
+3
+20 30 
+1.ENQUEUE
+2.DEQUEUE
+3.DISPLAY
+4.EXIT
+Enter the choice:
+4
